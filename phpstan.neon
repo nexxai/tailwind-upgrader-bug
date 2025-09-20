@@ -1,0 +1,16 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+
+    paths:
+        - app/
+
+    excludePaths:
+        - app/Console/Commands/MigrateDbEngineCommand.php
+        - app/Console/Commands/ImportMembersCommand.php
+
+    # Level 9 is the highest level
+    level: 5
+
+    treatPhpDocTypesAsCertain: false
